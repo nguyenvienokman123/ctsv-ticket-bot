@@ -27,5 +27,11 @@
   "45",
   "46"
  ],
- "auth_alerted": false
+ "auth_alerted": false,
+ "fails": 0,
+ "error": "",
+ "last_alert": "",
+ "new_today": [],
+ "last_report": "",
+ "count": 25
 }

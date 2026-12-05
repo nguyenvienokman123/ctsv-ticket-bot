@@ -1,3 +1,4 @@
+import re
 import json
 import os
 from datetime import datetime, timedelta
@@ -36,6 +37,28 @@ def notify(text: str) -> bool:
         return False
 
 
+def token_from_telegram():
+    """Lấy token 32 ký tự mới nhất bạn gửi vào chat với bot (Telegram giữ tin ~24h)."""
+    try:
+        r = requests.get(
+            f"https://api.telegram.org/bot{BOT_TOKEN}/getUpdates",
+            params={"limit": 100},
+            timeout=30,
+        )
+        r.raise_for_status()
+        found = None
+        for u in r.json().get("result", []):
+            m = u.get("message") or {}
+            if str(m.get("chat", {}).get("id")) != str(CHAT_ID):
+                continue
+            hit = re.search(r"\b[0-9A-Fa-f]{32}\b", m.get("text") or "")
+            if hit:
+                found = hit.group(0)
+        return found
+    except Exception:
+        return None
+
+
 def load_state() -> dict:
     state = {
         "initialized": False, "seen": [], "auth_alerted": False,
@@ -55,10 +78,12 @@ def save_state(state: dict) -> None:
 
 def fetch_events():
     """Trả về (sự_kiện, loại_lỗi, mô_tả_lỗi)."""
+    # Ưu tiên token bạn vừa gửi vào Telegram, không có thì dùng secret HUST_TOKEN
+    token = token_from_telegram() or HUST_TOKEN
     try:
         r = requests.post(
             API_URL,
-            json={"Token": HUST_TOKEN, "UserName": HUST_USERNAME},
+            json={"Token": token, "UserName": HUST_USERNAME},
             headers={
                 "User-Agent": "Mozilla/5.0",
                 "Origin": "https://ctsv.hust.edu.vn",
@@ -94,8 +119,9 @@ def handle_error(state: dict, kind: str, detail: str, now: datetime) -> None:
         return
 
     if kind == "auth":
-        text = (f"⚠️ Bot không đọc được dữ liệu ({detail}). Có thể token hết hạn, "
-                "hãy đăng nhập lại và cập nhật HUST_TOKEN.")
+        text = (f"⚠️ Bot không đọc được dữ liệu ({detail}). Có thể token hết hạn: "
+                "hãy đăng nhập lại CTSV, lấy token mới (cookie TokenBKNexus) "
+                "rồi gửi riêng chuỗi 32 ký tự đó vào chat này.")
     else:
         text = f"⚠️ Bot lỗi {FAILS_BEFORE_ALERT} lần liên tiếp: {detail}"
     if notify(text):

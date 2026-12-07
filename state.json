@@ -28,8 +28,8 @@
   "46"
  ],
  "auth_alerted": false,
- "fails": 1,
- "error": "Trang HUST trả về mã 404",
+ "fails": 0,
+ "error": "",
  "last_alert": "",
  "new_today": [],
  "last_report": "2026-12-06",

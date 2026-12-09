@@ -29,10 +29,10 @@
   "47",
   "48"
  ],
- "auth_alerted": false,
+ "auth_alerted": true,
  "fails": 0,
- "error": "",
- "last_alert": "",
+ "error": "Phiên đăng nhập không hợp lệ",
+ "last_alert": "2026-12-09T20:50:51+07:00",
  "new_today": [],
  "last_report": "2026-12-09",
  "count": 26

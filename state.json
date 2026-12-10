@@ -31,8 +31,8 @@
   "49"
  ],
  "auth_alerted": false,
- "fails": 0,
- "error": "",
+ "fails": 1,
+ "error": "Trang HUST trả về mã 404",
  "last_alert": "",
  "new_today": [
   "TỌA ĐÀM GIAO LƯU VÀ TÌM HIỂU NGÀNH BÁN DẪN CÙNG LAM RESEARCH"

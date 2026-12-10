@@ -31,7 +31,7 @@
   "49"
  ],
  "auth_alerted": false,
- "fails": 1,
+ "fails": 2,
  "error": "Trang HUST trả về mã 404",
  "last_alert": "",
  "new_today": [

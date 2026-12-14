@@ -31,8 +31,8 @@
   "49"
  ],
  "auth_alerted": true,
- "fails": 0,
- "error": "Phiên đăng nhập không hợp lệ",
+ "fails": 1,
+ "error": "Không đọc được trang HUST (ConnectionError)",
  "last_alert": "2026-12-14T21:31:20+07:00",
  "new_today": [],
  "last_report": "2026-12-14",

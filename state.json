@@ -31,10 +31,10 @@
   "49",
   "50"
  ],
- "auth_alerted": false,
+ "auth_alerted": true,
  "fails": 0,
- "error": "",
- "last_alert": "",
+ "error": "Phiên đăng nhập không hợp lệ",
+ "last_alert": "2026-12-18T05:01:29+07:00",
  "new_today": [],
  "last_report": "2026-12-17",
  "count": 25

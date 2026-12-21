@@ -34,9 +34,9 @@
   "52"
  ],
  "auth_alerted": false,
- "fails": 2,
+ "fails": 3,
  "error": "Không đọc được trang HUST (SSLError)",
- "last_alert": "",
+ "last_alert": "2026-12-21T10:31:14+07:00",
  "new_today": [],
  "last_report": "2026-12-20",
  "count": 27

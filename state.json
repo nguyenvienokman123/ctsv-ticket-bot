@@ -33,10 +33,10 @@
   "51",
   "52"
  ],
- "auth_alerted": false,
+ "auth_alerted": true,
  "fails": 3,
- "error": "Không đọc được trang HUST (SSLError)",
- "last_alert": "2026-12-21T10:31:14+07:00",
+ "error": "Phiên đăng nhập không hợp lệ",
+ "last_alert": "2026-12-21T10:38:56+07:00",
  "new_today": [],
  "last_report": "2026-12-20",
  "count": 27

@@ -35,7 +35,7 @@
  ],
  "auth_alerted": true,
  "fails": 1,
- "error": "Trang HUST trả về mã 502",
+ "error": "Phiên đăng nhập không hợp lệ",
  "last_alert": "2026-12-27T01:11:00+07:00",
  "new_today": [],
  "last_report": "2026-12-26",

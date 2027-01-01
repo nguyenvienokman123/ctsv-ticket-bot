@@ -31,13 +31,22 @@
   "49",
   "50",
   "51",
-  "52"
+  "52",
+  "53",
+  "54",
+  "55",
+  "56"
  ],
- "auth_alerted": true,
- "fails": 1,
- "error": "Phiên đăng nhập không hợp lệ",
- "last_alert": "2027-01-01T21:10:54+07:00",
- "new_today": [],
+ "auth_alerted": false,
+ "fails": 0,
+ "error": "",
+ "last_alert": "",
+ "new_today": [
+  "[Số 15]  Tọa đàm xây dựng động lực học tập _Tháng 12.2026",
+  "Hội thảo về Trí tuệ nhân tạo (AI): Cơ sở khoa học cho phát triển công nghệ và công nghiệp AI tại Việt Nam",
+  "(Ca sáng ngày 28/12) Hỗ trợ phát hồ sơ khám sức khỏe",
+  "Buổi trò chuyện với chủ đề: “Tháo gỡ áp lực – Nhẹ lòng mùa thi”."
+ ],
  "last_report": "2027-01-01",
  "count": 26
 }

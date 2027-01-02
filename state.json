@@ -37,10 +37,10 @@
   "55",
   "56"
  ],
- "auth_alerted": false,
+ "auth_alerted": true,
  "fails": 0,
- "error": "",
- "last_alert": "",
+ "error": "Phiên đăng nhập không hợp lệ",
+ "last_alert": "2027-01-02T10:01:34+07:00",
  "new_today": [
   "[Số 15]  Tọa đàm xây dựng động lực học tập _Tháng 12.2026",
   "Hội thảo về Trí tuệ nhân tạo (AI): Cơ sở khoa học cho phát triển công nghệ và công nghiệp AI tại Việt Nam",
